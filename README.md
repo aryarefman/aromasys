@@ -203,8 +203,8 @@ AromaSys replaces the spreadsheet workflow with a full-stack digital operations 
 ### 1. Clone
 
 ```bash
-git clone https://github.com/aryarefman/cyberhack-digendong-bokem.git
-cd cyberhack-digendong-bokem
+git clone https://github.com/aryarefman/aromasys.git
+cd aromasys
 ```
 
 ### 2. Install dependencies
@@ -324,7 +324,7 @@ PORT               = (set automatically by Render)
 ## Project Structure
 
 ```
-cyberhack-digendong-bokem/
+aromasys/
 │
 ├── backend/                          # Express.js REST API (deployed on Render)
 │   ├── scripts/
